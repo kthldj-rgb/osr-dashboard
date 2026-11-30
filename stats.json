@@ -8320,6 +8320,16 @@
         "negligenceClaimSetup": 0,
         "total": 56,
         "source": "자동 계산"
+      },
+      {
+        "date": "2026-11-30",
+        "damageClosed": 64,
+        "negligenceClosed": 4,
+        "atfaultClaimSetup": 74,
+        "negligenceClaimSetup": 39,
+        "total": 181,
+        "source": "자동 계산",
+        "note": "기준값(dayStartSnapshot)이 금요일(11/27) 마지막 관측 시점(latestSnapshot)에서 오늘(월 11/30)로 승격된 첫 회차 - 주말 2박(금 18:11→월 14:15) 전체 증분이 이 하루치 entry에 반영됩니다."
       }
     ],
     "lastSnapshot": {
@@ -8332,21 +8342,20 @@
       "note": "2026-11-27부터 dayStartSnapshot/latestSnapshot 이중 구조로 대체됨 - 이 필드는 하위호환용으로만 유지, 새 계산은 dayStartSnapshot 기준."
     },
     "dayStartSnapshot": {
-      "date": "2026-11-27",
-      "damage_finalized": 2074,
-      "atfault_finalized": 2551,
-      "negligence_finalized": 937,
-      "atfault_pending": 3,
-      "negligence_pending": 1,
-      "note": "2026-11-27 14:xx KST 이중 스냅샷 구조 전환 시점에 생성 - 오늘 남은 회차는 이 시점부터 계산됨(오늘 278건 집계와는 별개 구간, 과거 기여분 손실 아님 - 278은 이미 note로 투명 공개됨)."
-    },
-    "latestSnapshot": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "damage_finalized": 2087,
       "atfault_finalized": 2594,
       "negligence_finalized": 923,
       "atfault_pending": 3,
       "negligence_pending": 1
+    },
+    "latestSnapshot": {
+      "damage_finalized": 2151,
+      "atfault_finalized": 2668,
+      "negligence_finalized": 927,
+      "atfault_pending": 3,
+      "negligence_pending": 36,
+      "date": "2026-11-30"
     }
   },
   "dataQualityFlags": [
