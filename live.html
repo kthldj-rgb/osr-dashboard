@@ -737,17 +737,21 @@ function render(data){
     renderReturnDelayPage();
   }
 
-  if(data.dataQualityFlags && data.dataQualityFlags.length){
+  const visibleFlags = (data.dataQualityFlags || []).filter(f => !f.suppressDisplay);
+  if(visibleFlags.length){
     const banner = document.getElementById('dataQualityBanner');
     const bannerText = document.getElementById('dataQualityBannerText');
     const bannerList = document.getElementById('dataQualityBannerList');
     banner.style.display = 'block';
-    const flags = [...data.dataQualityFlags].reverse();
+    const flags = [...visibleFlags].reverse();
     bannerText.innerHTML = `<b>⚠️ 데이터 품질 경고 (${flags.length}건)</b> — 가장 최근: [${flags[0].date || ''}] ${flags[0].metric || ''}`;
     bannerList.innerHTML = flags.map(f => `
       <div style="background:rgba(0,0,0,.2); border-radius:8px; padding:10px 12px; font-size:13px; line-height:1.5;">
         <b>[${f.date || ''}] ${f.metric || ''}</b><br>${f.reason || ''}
       </div>`).join('');
+  } else {
+    const banner = document.getElementById('dataQualityBanner');
+    if(banner) banner.style.display = 'none';
   }
 
   if(data.dailyThroughput && data.dailyThroughput.daily && data.dailyThroughput.daily.length){
