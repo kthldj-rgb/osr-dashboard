@@ -8503,7 +8503,7 @@
     "latestSnapshot": {
       "damage_finalized": 2209,
       "atfault_finalized": 2718,
-      "negligence_finalized": 888,
+      "negligence_finalized": 889,
       "atfault_pending": 41,
       "negligence_pending": 68,
       "date": "2026-12-01"
