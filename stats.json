@@ -8500,9 +8500,9 @@
         "date": "2026-12-01",
         "damageClosed": 56,
         "negligenceClosed": 0,
-        "atfaultClaimSetup": 84,
+        "atfaultClaimSetup": 141,
         "negligenceClaimSetup": 0,
-        "total": 140,
+        "total": 197,
         "source": "자동 계산"
       }
     ],
@@ -8524,12 +8524,12 @@
       "negligence_pending": 35
     },
     "latestSnapshot": {
+      "date": "2026-12-01",
       "damage_finalized": 2209,
-      "atfault_finalized": 2718,
+      "atfault_finalized": 2734,
       "negligence_finalized": 889,
-      "atfault_pending": 41,
-      "negligence_pending": 68,
-      "date": "2026-12-01"
+      "atfault_pending": 82,
+      "negligence_pending": 11
     }
   },
   "dataQualityFlags": [
