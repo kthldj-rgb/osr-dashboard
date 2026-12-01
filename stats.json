@@ -8504,10 +8504,10 @@
       {
         "date": "2026-12-01",
         "damageClosed": 56,
-        "negligenceClosed": 0,
+        "negligenceClosed": 11,
         "atfaultClaimSetup": 99,
         "negligenceClaimSetup": 0,
-        "total": 155,
+        "total": 166,
         "source": "자동 계산"
       }
     ],
@@ -8532,9 +8532,9 @@
       "date": "2026-12-01",
       "damage_finalized": 2209,
       "atfault_finalized": 2771,
-      "negligence_finalized": 907,
+      "negligence_finalized": 941,
       "atfault_pending": 3,
-      "negligence_pending": 50
+      "negligence_pending": 15
     }
   },
   "dataQualityFlags": [
