@@ -8776,12 +8776,12 @@
       "negligence_pending": 6
     },
     "latestSnapshot": {
+      "date": "2026-12-02",
       "damage_finalized": 2274,
       "atfault_finalized": 2814,
       "negligence_finalized": 973,
       "atfault_pending": 3,
-      "negligence_pending": 1,
-      "date": "2026-12-02"
+      "negligence_pending": 1
     }
   },
   "dataQualityFlags": [
