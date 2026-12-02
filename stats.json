@@ -8680,6 +8680,15 @@
         "negligenceClaimSetup": 0,
         "total": 202,
         "source": "자동 계산"
+      },
+      {
+        "date": "2026-12-02",
+        "damageClosed": 49,
+        "negligenceClosed": 2,
+        "atfaultClaimSetup": 12,
+        "negligenceClaimSetup": 21,
+        "total": 84,
+        "source": "자동 계산"
       }
     ],
     "lastSnapshot": {
@@ -8692,20 +8701,20 @@
       "note": "2026-11-27부터 dayStartSnapshot/latestSnapshot 이중 구조로 대체됨 - 이 필드는 하위호환용으로만 유지, 새 계산은 dayStartSnapshot 기준."
     },
     "dayStartSnapshot": {
-      "date": "2026-12-01",
-      "damage_finalized": 2153,
-      "atfault_finalized": 2672,
-      "negligence_finalized": 930,
-      "atfault_pending": 3,
-      "negligence_pending": 35
-    },
-    "latestSnapshot": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "damage_finalized": 2224,
       "atfault_finalized": 2790,
       "negligence_finalized": 943,
       "atfault_pending": 3,
       "negligence_pending": 6
+    },
+    "latestSnapshot": {
+      "damage_finalized": 2273,
+      "atfault_finalized": 2797,
+      "negligence_finalized": 945,
+      "atfault_pending": 8,
+      "negligence_pending": 25,
+      "date": "2026-12-02"
     }
   },
   "dataQualityFlags": [
