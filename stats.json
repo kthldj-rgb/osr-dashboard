@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T01:20:36.923Z",
+  "lastUpdated": "2026-12-03T01:54:21.551Z",
   "totals": {
     "totalRuns": 82,
     "uniqueCases": 6072,
@@ -8957,6 +8957,15 @@
         "negligenceClaimSetup": 25,
         "total": 155,
         "source": "자동 계산"
+      },
+      {
+        "date": "2026-12-03",
+        "damageClosed": 69,
+        "negligenceClosed": 0,
+        "atfaultClaimSetup": 25,
+        "negligenceClaimSetup": 18,
+        "total": 112,
+        "source": "자동 계산"
       }
     ],
     "lastSnapshot": {
@@ -8969,20 +8978,20 @@
       "note": "2026-11-27부터 dayStartSnapshot/latestSnapshot 이중 구조로 대체됨 - 이 필드는 하위호환용으로만 유지, 새 계산은 dayStartSnapshot 기준."
     },
     "dayStartSnapshot": {
-      "date": "2026-12-02",
-      "damage_finalized": 2224,
-      "atfault_finalized": 2790,
-      "negligence_finalized": 943,
-      "atfault_pending": 3,
-      "negligence_pending": 6
-    },
-    "latestSnapshot": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "damage_finalized": 2276,
       "atfault_finalized": 2838,
       "negligence_finalized": 973,
       "atfault_pending": 3,
       "negligence_pending": 1
+    },
+    "latestSnapshot": {
+      "date": "2026-12-03",
+      "damage_finalized": 2345,
+      "atfault_finalized": 2851,
+      "negligence_finalized": 973,
+      "atfault_pending": 15,
+      "negligence_pending": 19
     }
   },
   "dataQualityFlags": [
