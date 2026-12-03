@@ -8802,9 +8802,17 @@
         "count": 114,
         "excludedCount": 11,
         "extractFailedCount": 0
+      },
+      {
+        "date": "2026-12-02",
+        "avgMinutes": 239.3,
+        "count": 142,
+        "excludedCount": 8,
+        "extractFailedCount": 0,
+        "note": "평소(113~174분)보다 평균이 높게 나옴 - 최대 지연건(1446분/1413분 등)이 여러 건으로, 반납 다음날 계약서가 저장된 케이스가 다수 포함된 영향으로 추정(계산 버그 아님, 실제 업로드 지연)."
       }
     ],
-    "lastComputedDate": "2026-12-01"
+    "lastComputedDate": "2026-12-02"
   },
   "dailyThroughput": {
     "note": "접수일 기준이 아니라 실제로 그 날짜에 새로 종결/청구설정된 건수(자동화+직원 전체). 전날 종료 시점 대비 증감으로 계산.",
