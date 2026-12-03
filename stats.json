@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T07:14:21.355Z",
+  "lastUpdated": "2026-12-03T07:17:15.352Z",
   "totals": {
     "totalRuns": 82,
     "uniqueCases": 6072,
@@ -8916,11 +8916,11 @@
       },
       {
         "date": "2026-12-03",
-        "damageClosed": 78,
-        "negligenceClosed": 5,
-        "atfaultClaimSetup": 66,
-        "negligenceClaimSetup": 6,
-        "total": 155,
+        "damageClosed": 81,
+        "negligenceClosed": 0,
+        "atfaultClaimSetup": 71,
+        "negligenceClaimSetup": 0,
+        "total": 152,
         "source": "자동 계산"
       }
     ],
@@ -8942,12 +8942,12 @@
       "negligence_pending": 1
     },
     "latestSnapshot": {
-      "date": "2026-12-03",
-      "damage_finalized": 2354,
-      "atfault_finalized": 2902,
-      "negligence_finalized": 978,
+      "damage_finalized": 2357,
+      "atfault_finalized": 2907,
+      "negligence_finalized": 970,
       "atfault_pending": 5,
-      "negligence_pending": 2
+      "negligence_pending": 2,
+      "date": "2026-12-03"
     }
   },
   "dataQualityFlags": [
