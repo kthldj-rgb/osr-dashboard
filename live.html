@@ -709,18 +709,23 @@ function render(data){
 
   if(data.handoffTracking){
     const ht = data.handoffTracking;
-    if(ht.cumulativeFinalized){
-      document.getElementById('hero-cumulative').textContent = ht.cumulativeFinalized.count.toLocaleString();
+    const cb = ht.categoryBreakdown || {};
+    // 필드명이 드물게 드리프트(cumulativeFinalized/pendingStaffFinalization 대신 indicatorA/B만 있는 회차가 반복 발생)되는 것에 대비해, categoryBreakdown 합계로 항상 독립적으로 계산해 푸백한다.
+    const cbFinalizedSum = (cb.damage?.finalized || 0) + (cb.atfault?.finalized || 0) + (cb.negligence?.finalized || 0);
+    const cbPendingSum = (cb.atfault?.pendingStaffFinalization || 0) + (cb.negligence?.pendingStaffFinalization || 0);
+    const cumulativeCount = ht.cumulativeFinalized?.count ?? ht.indicatorA ?? (cbFinalizedSum || null);
+    const pendingCount = ht.pendingStaffFinalization?.count ?? ht.indicatorB ?? (ht.categoryBreakdown ? cbPendingSum : null);
+    if(cumulativeCount != null){
+      document.getElementById('hero-cumulative').textContent = cumulativeCount.toLocaleString();
     }
-    if(ht.pendingStaffFinalization){
-      document.getElementById('hero-pending').textContent = ht.pendingStaffFinalization.count.toLocaleString();
+    if(pendingCount != null){
+      document.getElementById('hero-pending').textContent = pendingCount.toLocaleString();
     }
-    if(ht.cumulativeFinalized && ht.pendingStaffFinalization){
-      document.getElementById('hero-total-handled').textContent = (ht.cumulativeFinalized.count + ht.pendingStaffFinalization.count).toLocaleString();
+    if(cumulativeCount != null && pendingCount != null){
+      document.getElementById('hero-total-handled').textContent = (cumulativeCount + pendingCount).toLocaleString();
     }
     if(ht.categoryBreakdown){
       renderCategoryGrid(ht.categoryBreakdown);
-      const cb = ht.categoryBreakdown;
       const unresolved = (cb.damage?.pendingDocsOrOther || 0) + (cb.atfault?.pendingStaffFinalization || 0) + (cb.negligence?.pendingStaffFinalization || 0);
       document.getElementById('hero-unresolved').textContent = unresolved.toLocaleString();
     }
