@@ -9171,5 +9171,161 @@
       "reason": "직전(11:05) 대비 25->7로 감소. 교차확인: negligence.pendingStaffFinalization 20->2(-18), negligence.finalized 987->1009(+22) - pending 감소분과 finalized 증가분이 같은 방향으로 움직여 업무시간 중 직원 직접 종결처리 패턴(b)와 일치. atfault.pendingStaffFinalization 변동 5->5.",
       "suppressDisplay": true
     }
-  ]
+  ],
+  "dispatchTimeTracking": {
+    "daily": [
+      {
+        "date": "2026-11-01",
+        "avgMinutes": 995.1,
+        "count": 22
+      },
+      {
+        "date": "2026-11-02",
+        "avgMinutes": 1294.5,
+        "count": 264
+      },
+      {
+        "date": "2026-11-03",
+        "avgMinutes": 1789.2,
+        "count": 153
+      },
+      {
+        "date": "2026-11-04",
+        "avgMinutes": 1805.1,
+        "count": 132
+      },
+      {
+        "date": "2026-11-05",
+        "avgMinutes": 2592.3,
+        "count": 117
+      },
+      {
+        "date": "2026-11-06",
+        "avgMinutes": 2409.1,
+        "count": 114
+      },
+      {
+        "date": "2026-11-07",
+        "avgMinutes": 1080.9,
+        "count": 33
+      },
+      {
+        "date": "2026-11-08",
+        "avgMinutes": 1697.3,
+        "count": 12
+      },
+      {
+        "date": "2026-11-09",
+        "avgMinutes": 1442.3,
+        "count": 238
+      },
+      {
+        "date": "2026-11-10",
+        "avgMinutes": 1533.1,
+        "count": 115
+      },
+      {
+        "date": "2026-11-11",
+        "avgMinutes": 1479.1,
+        "count": 119
+      },
+      {
+        "date": "2026-11-12",
+        "avgMinutes": 2347.8,
+        "count": 127
+      },
+      {
+        "date": "2026-11-13",
+        "avgMinutes": 2831.5,
+        "count": 111
+      },
+      {
+        "date": "2026-11-14",
+        "avgMinutes": 2182.7,
+        "count": 21
+      },
+      {
+        "date": "2026-11-15",
+        "avgMinutes": 803.4,
+        "count": 17
+      },
+      {
+        "date": "2026-11-16",
+        "avgMinutes": 1175.4,
+        "count": 230
+      },
+      {
+        "date": "2026-11-17",
+        "avgMinutes": 1557.1,
+        "count": 134
+      },
+      {
+        "date": "2026-11-18",
+        "avgMinutes": 1566,
+        "count": 123
+      },
+      {
+        "date": "2026-11-19",
+        "avgMinutes": 2413.3,
+        "count": 116
+      },
+      {
+        "date": "2026-11-20",
+        "avgMinutes": 2771.2,
+        "count": 124
+      },
+      {
+        "date": "2026-11-21",
+        "avgMinutes": 1114.8,
+        "count": 28
+      },
+      {
+        "date": "2026-11-22",
+        "avgMinutes": 961,
+        "count": 25
+      },
+      {
+        "date": "2026-11-23",
+        "avgMinutes": 1081.6,
+        "count": 200
+      },
+      {
+        "date": "2026-11-24",
+        "avgMinutes": 1455,
+        "count": 139
+      },
+      {
+        "date": "2026-11-25",
+        "avgMinutes": 857,
+        "count": 106
+      },
+      {
+        "date": "2026-11-26",
+        "avgMinutes": 1453.6,
+        "count": 90
+      },
+      {
+        "date": "2026-11-27",
+        "avgMinutes": 2175.3,
+        "count": 72
+      },
+      {
+        "date": "2026-11-28",
+        "avgMinutes": 571.4,
+        "count": 8
+      },
+      {
+        "date": "2026-11-29",
+        "avgMinutes": 429.4,
+        "count": 8
+      },
+      {
+        "date": "2026-11-30",
+        "avgMinutes": 534.5,
+        "count": 88
+      }
+    ],
+    "lastComputedDate": "2026-11-30",
+    "note": "접수일시~배차일시 소요시간(분). 음수(배차가 접수보다 빠른 데이터 이상치)는 제외. 11월은 과거 데이터로 일괄 계산했고, 12/1부터는 매일 자동 갱신됩니다."
+  }
 }
