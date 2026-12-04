@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T05:10:45.011Z",
+  "lastUpdated": "2026-12-04T05:11:12.117Z",
   "totals": {
     "totalRuns": 83,
     "uniqueCases": 6462,
@@ -9030,11 +9030,11 @@
       },
       {
         "date": "2026-12-04",
-        "damageClosed": 86,
-        "negligenceClosed": 40,
-        "atfaultClaimSetup": 39,
-        "negligenceClaimSetup": 40,
-        "total": 205,
+        "damageClosed": 96,
+        "negligenceClosed": 33,
+        "atfaultClaimSetup": 50,
+        "negligenceClaimSetup": 33,
+        "total": 212,
         "source": "자동 계산"
       }
     ],
@@ -9056,9 +9056,9 @@
       "negligence_pending": 2
     },
     "latestSnapshot": {
-      "damage_finalized": 2472,
-      "atfault_finalized": 2968,
-      "negligence_finalized": 1008,
+      "damage_finalized": 2482,
+      "atfault_finalized": 2979,
+      "negligence_finalized": 1001,
       "atfault_pending": 5,
       "negligence_pending": 2,
       "date": "2026-12-04"
