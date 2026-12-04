@@ -111,6 +111,7 @@
       <a href="#category">카테고리별 내역</a>
       <a href="#completionRate">종결율</a>
       <a href="#returnDelay">반납지연</a>
+      <a href="#dispatch-time">배차 소요시간</a>
       <a href="#overdue">미반납 추적</a>
       <a href="#timeline">처리 타임라인</a>
       <a href="#log">실행 로그</a>
@@ -275,6 +276,25 @@
   </div>
 </section>
 
+<section class="sec" id="dispatch-time" style="padding-top:0;">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Dispatch Turnaround</div>
+      <div class="sec-title">배차 소요시간</div>
+      <div class="sec-desc">접수일시부터 배차 확정까지 걸린 시간을 일별로 계산합니다 (2026년 11월 전체 백필 후 매일 자동 갱신).</div>
+    </div>
+    <div class="chart-card" id="dispatchTimeCard">
+      <div style="color:var(--txt-faint); font-size:13px; text-align:center; padding:30px;" id="dispatchTimeEmpty">데이터 수집 중…</div>
+      <div class="case-chips" id="dispatchTimeChips" style="display:none;"></div>
+      <div class="week-nav" id="dispatchTimeNav" style="display:none;">
+        <button id="dtPrev" onclick="changeDispatchTimePage(1)">← 이전</button>
+        <span><b id="dtPageLabel">-</b></span>
+        <button id="dtNext" onclick="changeDispatchTimePage(-1)">다음 →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="timeline" style="padding-top:0;">
   <div class="wrap">
     <div class="sec-head">
@@ -322,6 +342,11 @@
         <thead><tr><th>날짜</th><th>피해종결</th><th>과실종결</th><th>가해청구설정</th><th>과실청구설정</th><th>합계</th></tr></thead>
         <tbody id="throughputBody"><tr><td colspan="6" style="text-align:center; padding:40px;">불러오는 중...</td></tr></tbody>
       </table>
+      <div class="week-nav">
+        <button id="tpPrev" onclick="changeThroughputWeek(1)">← 이전 주</button>
+        <span><b id="tpWeekLabel">-</b></span>
+        <button id="tpNext" onclick="changeThroughputWeek(-1)">다음 주 →</button>
+      </div>
     </div>
   </div>
 </section>
@@ -466,6 +491,49 @@ function badgeFor(status, cases){
 let allRunsData = [];
 let weekOffset = 0;
 
+let throughputFullData = [];
+let throughputWeekOffset = 0;
+function getMondayKey(dateStr){
+  const d = new Date(dateStr+'T00:00:00+09:00');
+  const day = d.getDay(); // 0=일,1=월,...6=토
+  const diffToMonday = (day === 0) ? -6 : 1 - day;
+  const monday = new Date(d);
+  monday.setDate(d.getDate() + diffToMonday);
+  return monday.getFullYear() + '-' + (monday.getMonth()+1).toString().padStart(2,'0') + '-' + monday.getDate().toString().padStart(2,'0');
+}
+function renderThroughputWeek(){
+  if(!throughputFullData.length) return;
+  const weeksMap = {};
+  throughputFullData.forEach(d => {
+    const wk = getMondayKey(d.date);
+    (weeksMap[wk] = weeksMap[wk] || []).push(d);
+  });
+  const weekKeys = Object.keys(weeksMap).sort((a,b)=> new Date(b) - new Date(a)); // 최신주 먼저
+  const totalWeeks = weekKeys.length;
+  throughputWeekOffset = Math.max(0, Math.min(throughputWeekOffset, totalWeeks - 1));
+  const currentWeekKey = weekKeys[throughputWeekOffset];
+  const weekRows = [...weeksMap[currentWeekKey]].sort((a,b)=> new Date(a.date) - new Date(b.date)); // 월->금 순
+
+  const tpBody = document.getElementById('throughputBody');
+  tpBody.innerHTML = weekRows.map(d => {
+    const dow = ['일','월','화','수','목','금','토'][new Date(d.date+'T00:00:00+09:00').getDay()];
+    const mainRow = `<tr><td>${d.date}(${dow})${d.note ? ' ⚠️' : ''}</td><td>${d.damageClosed}</td><td>${d.negligenceClosed}</td><td>${d.atfaultClaimSetup}</td><td>${d.negligenceClaimSetup}</td><td><b>${d.total}</b></td></tr>`;
+    const noteRow = d.note ? `<tr><td colspan="6" style="font-size:12px; color:var(--warn); padding:4px 16px 12px; border-bottom:1px solid var(--line);">⚠️ ${d.note}</td></tr>` : '';
+    return mainRow + noteRow;
+  }).join('');
+
+  const weekTotal = weekRows.reduce((s,d)=>s+(d.total||0),0);
+  const mondayDate = new Date(currentWeekKey+'T00:00:00+09:00');
+  const fridayDate = new Date(mondayDate); fridayDate.setDate(mondayDate.getDate()+4);
+  document.getElementById('tpWeekLabel').textContent = `${fmtDateOnly(mondayDate.getTime())} ~ ${fmtDateOnly(fridayDate.getTime())} (주간 합계 ${weekTotal}건) · ${throughputWeekOffset+1} / ${totalWeeks}주`;
+  document.getElementById('tpPrev').disabled = throughputWeekOffset >= totalWeeks - 1;
+  document.getElementById('tpNext').disabled = throughputWeekOffset <= 0;
+}
+function changeThroughputWeek(delta){
+  throughputWeekOffset = Math.max(0, throughputWeekOffset + delta);
+  renderThroughputWeek();
+}
+
 let returnDelayFullData = [];
 let returnDelayPage = 0;
 const RD_PAGE_SIZE = 14;
@@ -484,6 +552,26 @@ function renderReturnDelayPage(){
 function changeReturnDelayPage(delta){
   returnDelayPage = Math.max(0, returnDelayPage + delta);
   renderReturnDelayPage();
+}
+
+let dispatchTimeFullData = [];
+let dispatchTimePage = 0;
+const DT_PAGE_SIZE = 14;
+function renderDispatchTimePage(){
+  const chipsEl = document.getElementById('dispatchTimeChips');
+  chipsEl.style.display = 'flex';
+  const sorted = [...dispatchTimeFullData].reverse(); // 최신순
+  const start = dispatchTimePage * DT_PAGE_SIZE;
+  const pageItems = sorted.slice(start, start + DT_PAGE_SIZE).reverse(); // 다시 오래된순으로 표시
+  chipsEl.innerHTML = pageItems.map(d => `<span class="case-chip">${d.date}: 평균 ${formatMinutesAsHM(d.avgMinutes)} (${d.count}건)</span>`).join('');
+  const totalPages = Math.max(1, Math.ceil(sorted.length / DT_PAGE_SIZE));
+  document.getElementById('dtPageLabel').textContent = `${dispatchTimePage+1} / ${totalPages} 페이지 (총 ${dispatchTimeFullData.length}일)`;
+  document.getElementById('dtPrev').disabled = (dispatchTimePage+1) >= totalPages;
+  document.getElementById('dtNext').disabled = dispatchTimePage <= 0;
+}
+function changeDispatchTimePage(delta){
+  dispatchTimePage = Math.max(0, dispatchTimePage + delta);
+  renderDispatchTimePage();
 }
 
 function getWeekBounds(refDateMs, offset){
@@ -743,6 +831,14 @@ function render(data){
     renderReturnDelayPage();
   }
 
+  if(data.dispatchTimeTracking && data.dispatchTimeTracking.daily && data.dispatchTimeTracking.daily.length){
+    document.getElementById('dispatchTimeEmpty').style.display = 'none';
+    dispatchTimeFullData = data.dispatchTimeTracking.daily;
+    dispatchTimePage = 0;
+    document.getElementById('dispatchTimeNav').style.display = dispatchTimeFullData.length > DT_PAGE_SIZE ? 'flex' : 'none';
+    renderDispatchTimePage();
+  }
+
   const visibleFlags = (data.dataQualityFlags || []).filter(f => !f.suppressDisplay);
   if(visibleFlags.length){
     const banner = document.getElementById('dataQualityBanner');
@@ -761,14 +857,9 @@ function render(data){
   }
 
   if(data.dailyThroughput && data.dailyThroughput.daily && data.dailyThroughput.daily.length){
-    const tpBody = document.getElementById('throughputBody');
-    const tpRows = data.dailyThroughput.daily.slice(-14);
-    tpBody.innerHTML = tpRows.map(d => {
-      const dow = ['일','월','화','수','목','금','토'][new Date(d.date+'T00:00:00+09:00').getDay()];
-      const mainRow = `<tr><td>${d.date}(${dow})${d.note ? ' ⚠️' : ''}</td><td>${d.damageClosed}</td><td>${d.negligenceClosed}</td><td>${d.atfaultClaimSetup}</td><td>${d.negligenceClaimSetup}</td><td><b>${d.total}</b></td></tr>`;
-      const noteRow = d.note ? `<tr><td colspan="6" style="font-size:12px; color:var(--warn); padding:4px 16px 12px; border-bottom:1px solid var(--line);">⚠️ ${d.note}</td></tr>` : '';
-      return mainRow + noteRow;
-    }).reverse().join('');
+    throughputFullData = data.dailyThroughput.daily;
+    throughputWeekOffset = 0;
+    renderThroughputWeek();
   }
 
   if(data.completionRateTracking){
