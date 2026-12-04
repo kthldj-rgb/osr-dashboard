@@ -679,6 +679,7 @@ function renderLog(runs){
 }
 
 function render(data){
+  try{
   document.getElementById('lastUpdated').textContent = fmtTime(data.lastUpdated);
 
   const r17 = data.routines?.r17, r930 = data.routines?.r930;
@@ -767,10 +768,10 @@ function render(data){
 
   if(data.completionRateTracking){
     const crt = data.completionRateTracking;
-    document.getElementById('completionRateNum').textContent = crt.completionRate + '%';
-    document.getElementById('completionA').textContent = crt.A_total.toLocaleString();
-    document.getElementById('completionDone').textContent = crt.finalized.toLocaleString();
-    document.getElementById('completionPending').textContent = crt.pending.toLocaleString();
+    document.getElementById('completionRateNum').textContent = (crt.completionRate ?? 0) + '%';
+    document.getElementById('completionA').textContent = (crt.A_total ?? crt.aTotal ?? 0).toLocaleString();
+    document.getElementById('completionDone').textContent = (crt.finalized ?? 0).toLocaleString();
+    document.getElementById('completionPending').textContent = (crt.pending ?? 0).toLocaleString();
   }
 
   if(data.manualTrigger){
@@ -780,7 +781,11 @@ function render(data){
     document.querySelectorAll('.trigger-btn').forEach(b => b.disabled = true);
   }
 
-  lastGoodData = data;
+  } catch(e) {
+    console.error('render() 부분 실패(필드명 불일치 등) - 전체 갱신은 계속함:', e);
+  } finally {
+    lastGoodData = data;
+  }
 }
 
 async function poll(){
