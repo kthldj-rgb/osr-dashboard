@@ -8783,10 +8783,10 @@
     }
   },
   "completionRateTracking": {
-    "aTotal": 3894,
     "finalized": 2997,
     "pending": 897,
-    "completionRate": 76.96
+    "completionRate": 76.96,
+    "A_total": 3894
   },
   "returnDelayTracking": {
     "note": "렌터카 반납 업로드 평균 지연 시간. 일자별로, 그날 반납일시에 해당하는 건들에 대해 max(반납완료 로그시각, 계약서저장 로그시각) - 반납일시(필드값)의 평균(분). 협력업체 전산입력 기강해이 확인용. 강현우 사원 요청으로 2026-11-09 추가, 매일 전일분을 배치로 계산.",
