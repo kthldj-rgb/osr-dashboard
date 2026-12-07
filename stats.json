@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T08:06:56.342Z",
+  "lastUpdated": "2026-12-07T09:06:47.527Z",
   "totals": {
     "totalRuns": 86,
     "uniqueCases": 6488,
@@ -3421,7 +3421,7 @@
     },
     {
       "date": "2026-10-28",
-      "count": 153,
+      "count": 154,
       "caseNumbers": [
         "20261028A00171",
         "20261028A00169",
@@ -3480,6 +3480,7 @@
         "20261028A00112",
         "20261028A00111",
         "20261028A00110",
+        "20261028A00109",
         "20261028M00004",
         "20261028A00108",
         "20261028A00107",
@@ -6478,12 +6479,13 @@
     },
     {
       "date": "2026-11-23",
-      "count": 209,
+      "count": 211,
       "caseNumbers": [
         "20261123A00260",
         "20261123A00259",
         "20261123A00258",
         "20261123A00256",
+        "20261123A00254",
         "20261123A00253",
         "20261123A00249",
         "20261123A00247",
@@ -6659,6 +6661,7 @@
         "20261123A00041",
         "20261123A00040",
         "20261123A00039",
+        "20261123M00001",
         "20261123A00036",
         "20261123H00001",
         "20261123A00034",
@@ -6847,7 +6850,7 @@
     },
     {
       "date": "2026-11-25",
-      "count": 118,
+      "count": 120,
       "caseNumbers": [
         "20261125A00162",
         "20261125A00161",
@@ -6856,6 +6859,7 @@
         "20261125A00154",
         "20261125A00152",
         "20261125M00007",
+        "20261125M00006",
         "20261125M00005",
         "20261125A00148",
         "20261125A00147",
@@ -6914,6 +6918,7 @@
         "20261125A00074",
         "20261125A00073",
         "20261125A00072",
+        "20261125A00071",
         "20261125A00070",
         "20261125A00069",
         "20261125A00068",
@@ -7086,7 +7091,7 @@
     },
     {
       "date": "2026-11-27",
-      "count": 95,
+      "count": 96,
       "caseNumbers": [
         "20261127A00141",
         "20261127A00139",
@@ -7175,6 +7180,7 @@
         "20261127A00016",
         "20261127A00015",
         "20261127A00014",
+        "20261127A00013",
         "20261127A00012",
         "20261127A00011",
         "20261127A00008",
@@ -7385,7 +7391,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 48,
+      "count": 49,
       "caseNumbers": [
         "20261201A00125",
         "20261201A00122",
@@ -7421,6 +7427,7 @@
         "20261201A00045",
         "20261201A00044",
         "20261201A00043",
+        "20261201A00035",
         "20261201M00004",
         "20261201A00027",
         "20261201A00025",
@@ -7440,7 +7447,7 @@
     },
     {
       "date": "2026-12-02",
-      "count": 31,
+      "count": 32,
       "caseNumbers": [
         "20261202A00124",
         "20261202A00119",
@@ -7451,6 +7458,7 @@
         "20261202A00090",
         "20261202A00085",
         "20261202A00084",
+        "20261202A00071",
         "20261202A00069",
         "20261202A00068",
         "20261202A00065",
@@ -7478,10 +7486,12 @@
     },
     {
       "date": "2026-12-03",
-      "count": 8,
+      "count": 10,
       "caseNumbers": [
+        "20261203A00124",
         "20261203A00090",
         "20261203M00002",
+        "20261203A00027",
         "20261203A00026",
         "20261203A00022",
         "20261203A00020",
@@ -7493,9 +7503,10 @@
     },
     {
       "date": "2026-12-04",
-      "count": 4,
+      "count": 5,
       "caseNumbers": [
         "20261204A00095",
+        "20261204A00059",
         "20261204A00054",
         "20261204A00028",
         "20261204A00002"
@@ -8283,7 +8294,7 @@
     {
       "id": "daily-2026-10-28",
       "date": "2026-10-28",
-      "count": 153,
+      "count": 154,
       "type": "daily-aggregate"
     },
     {
@@ -8439,7 +8450,7 @@
     {
       "id": "daily-2026-11-23",
       "date": "2026-11-23",
-      "count": 209,
+      "count": 211,
       "type": "daily-aggregate"
     },
     {
@@ -8451,7 +8462,7 @@
     {
       "id": "daily-2026-11-25",
       "date": "2026-11-25",
-      "count": 118,
+      "count": 120,
       "type": "daily-aggregate"
     },
     {
@@ -8463,7 +8474,7 @@
     {
       "id": "daily-2026-11-27",
       "date": "2026-11-27",
-      "count": 95,
+      "count": 96,
       "type": "daily-aggregate"
     },
     {
@@ -8487,25 +8498,25 @@
     {
       "id": "daily-2026-12-01",
       "date": "2026-12-01",
-      "count": 48,
+      "count": 49,
       "type": "daily-aggregate"
     },
     {
       "id": "daily-2026-12-02",
       "date": "2026-12-02",
-      "count": 31,
+      "count": 32,
       "type": "daily-aggregate"
     },
     {
       "id": "daily-2026-12-03",
       "date": "2026-12-03",
-      "count": 8,
+      "count": 10,
       "type": "daily-aggregate"
     },
     {
       "id": "daily-2026-12-04",
       "date": "2026-12-04",
-      "count": 4,
+      "count": 5,
       "type": "daily-aggregate"
     },
     {
@@ -8528,41 +8539,41 @@
     }
   ],
   "handoffTracking": {
-    "indicatorA": 6690,
-    "indicatorB": 27,
+    "indicatorA": 6701,
+    "indicatorB": 25,
     "categoryBreakdown": {
       "damage": {
-        "finalized": 2591,
-        "pendingDocsOrOther": 351
+        "finalized": 2593,
+        "pendingDocsOrOther": 353
       },
       "atfault": {
-        "finalized": 3092,
-        "pendingStaffFinalization": 5
+        "finalized": 3099,
+        "pendingStaffFinalization": 4
       },
       "negligence": {
-        "finalized": 1007,
-        "pendingStaffFinalization": 22
+        "finalized": 1009,
+        "pendingStaffFinalization": 21
       }
     },
     "cumulativeFinalized": {
-      "count": 6690,
-      "lastChecked": "2026-12-07T08:06:56.342Z"
+      "count": 6701,
+      "lastChecked": "2026-12-07T09:06:47.527Z"
     },
     "pendingStaffFinalization": {
-      "count": 27,
+      "count": 25,
       "breakdown": {
-        "negligence": 22,
-        "atfault": 5
+        "negligence": 21,
+        "atfault": 4
       },
-      "lastChecked": "2026-12-07T08:06:56.342Z"
+      "lastChecked": "2026-12-07T09:06:47.527Z"
     },
-    "lastUpdated": "2026-12-07T08:06:56.342Z"
+    "lastUpdated": "2026-12-07T09:06:47.527Z"
   },
   "overdueTracking": {
-    "count": 109,
+    "count": 108,
     "breakdown": {
+      "단독": 35,
       "과실": 39,
-      "단독": 36,
       "정비": 4,
       "가해": 24,
       "자차": 5,
@@ -8570,27 +8581,17 @@
     },
     "cases": [
       {
+        "caseNumber": "20261127A00093",
+        "accType": "단독",
+        "days": 7
+      },
+      {
         "caseNumber": "20261130A00164",
         "accType": "과실",
         "days": 7
       },
       {
         "caseNumber": "20261130A00095",
-        "accType": "단독",
-        "days": 7
-      },
-      {
-        "caseNumber": "20261127A00140",
-        "accType": "과실",
-        "days": 9
-      },
-      {
-        "caseNumber": "20261128A00003",
-        "accType": "과실",
-        "days": 9
-      },
-      {
-        "caseNumber": "20261127A00093",
         "accType": "단독",
         "days": 7
       },
@@ -8603,6 +8604,16 @@
         "caseNumber": "20261130A00116",
         "accType": "단독",
         "days": 7
+      },
+      {
+        "caseNumber": "20261130A00026",
+        "accType": "단독",
+        "days": 7
+      },
+      {
+        "caseNumber": "20261111A00125",
+        "accType": "과실",
+        "days": 14
       },
       {
         "caseNumber": "20261130A00187",
@@ -8620,34 +8631,14 @@
         "days": 14
       },
       {
-        "caseNumber": "20261112A00141",
-        "accType": "과실",
-        "days": 25
-      },
-      {
-        "caseNumber": "20261130A00026",
-        "accType": "단독",
-        "days": 7
-      },
-      {
         "caseNumber": "20261127A00117",
         "accType": "과실",
         "days": 7
       },
       {
-        "caseNumber": "20261111A00125",
-        "accType": "과실",
-        "days": 14
-      },
-      {
         "caseNumber": "20261113A00002",
         "accType": "단독",
         "days": 24
-      },
-      {
-        "caseNumber": "20261124A00057",
-        "accType": "단독",
-        "days": 13
       },
       {
         "caseNumber": "20261130A00213",
@@ -8660,13 +8651,23 @@
         "days": 7
       },
       {
-        "caseNumber": "20261130A00055",
+        "caseNumber": "20261112A00141",
         "accType": "과실",
-        "days": 7
+        "days": 25
       },
       {
-        "caseNumber": "20261130A00004",
-        "accType": "가해",
+        "caseNumber": "20261118A00094",
+        "accType": "과실",
+        "days": 19
+      },
+      {
+        "caseNumber": "20261124A00057",
+        "accType": "단독",
+        "days": 13
+      },
+      {
+        "caseNumber": "20261130A00055",
+        "accType": "과실",
         "days": 7
       },
       {
@@ -8675,18 +8676,23 @@
         "days": 14
       },
       {
-        "caseNumber": "20261130A00015",
+        "caseNumber": "20261127A00140",
         "accType": "과실",
+        "days": 9
+      },
+      {
+        "caseNumber": "20261128A00003",
+        "accType": "과실",
+        "days": 9
+      },
+      {
+        "caseNumber": "20261130A00221",
+        "accType": "단독",
         "days": 7
       },
       {
-        "caseNumber": "20261118A00094",
-        "accType": "과실",
-        "days": 19
-      },
-      {
-        "caseNumber": "20261127A00089",
-        "accType": "과실",
+        "caseNumber": "20261127A00027",
+        "accType": "가해",
         "days": 7
       },
       {
@@ -8695,18 +8701,13 @@
         "days": 53
       },
       {
-        "caseNumber": "20261130A00248",
-        "accType": "과실",
+        "caseNumber": "20261130A00146",
+        "accType": "가해",
         "days": 7
       },
       {
-        "caseNumber": "20261124A00101",
+        "caseNumber": "20261130A00015",
         "accType": "과실",
-        "days": 13
-      },
-      {
-        "caseNumber": "20261130A00221",
-        "accType": "단독",
         "days": 7
       },
       {
@@ -8725,19 +8726,19 @@
         "days": 7
       },
       {
-        "caseNumber": "20261127A00027",
-        "accType": "가해",
-        "days": 7
-      },
-      {
-        "caseNumber": "20261130A00146",
-        "accType": "가해",
-        "days": 7
-      },
-      {
-        "caseNumber": "20261128A00023",
+        "caseNumber": "20261127A00089",
         "accType": "과실",
         "days": 7
+      },
+      {
+        "caseNumber": "20261130A00248",
+        "accType": "과실",
+        "days": 7
+      },
+      {
+        "caseNumber": "20261118A00028",
+        "accType": "가해",
+        "days": 19
       },
       {
         "caseNumber": "20261124A00098",
@@ -8748,6 +8749,26 @@
         "caseNumber": "20261127A00132",
         "accType": "가해",
         "days": 10
+      },
+      {
+        "caseNumber": "20261124A00101",
+        "accType": "과실",
+        "days": 13
+      },
+      {
+        "caseNumber": "20261128A00023",
+        "accType": "과실",
+        "days": 7
+      },
+      {
+        "caseNumber": "20261130A00064",
+        "accType": "단독",
+        "days": 7
+      },
+      {
+        "caseNumber": "20261128A00021",
+        "accType": "과실",
+        "days": 9
       },
       {
         "caseNumber": "20261118A00015",
@@ -8765,19 +8786,14 @@
         "days": 19
       },
       {
-        "caseNumber": "20261109A00086",
-        "accType": "단독",
-        "days": 28
-      },
-      {
-        "caseNumber": "20261115A00003",
-        "accType": "단독",
-        "days": 22
-      },
-      {
         "caseNumber": "20261115A00023",
         "accType": "과실",
         "days": 21
+      },
+      {
+        "caseNumber": "20261109A00086",
+        "accType": "단독",
+        "days": 28
       },
       {
         "caseNumber": "20261125A00144",
@@ -8785,9 +8801,9 @@
         "days": 12
       },
       {
-        "caseNumber": "20261125A00029",
-        "accType": "가해",
-        "days": 12
+        "caseNumber": "20261115A00003",
+        "accType": "단독",
+        "days": 22
       },
       {
         "caseNumber": "20261123A00116",
@@ -8795,19 +8811,34 @@
         "days": 14
       },
       {
+        "caseNumber": "20261130A00004",
+        "accType": "가해",
+        "days": 7
+      },
+      {
+        "caseNumber": "20261125A00029",
+        "accType": "가해",
+        "days": 12
+      },
+      {
         "caseNumber": "20261125A00043",
         "accType": "단독",
         "days": 12
       },
       {
-        "caseNumber": "20261127B00001",
-        "accType": "과실",
-        "days": 10
-      },
-      {
         "caseNumber": "20261119A00123",
         "accType": "가해",
         "days": 18
+      },
+      {
+        "caseNumber": "20261117A00053",
+        "accType": "단독",
+        "days": 20
+      },
+      {
+        "caseNumber": "20261123A00102",
+        "accType": "가해",
+        "days": 14
       },
       {
         "caseNumber": "20261013A00040",
@@ -8818,6 +8849,11 @@
         "caseNumber": "20261125A00157",
         "accType": "과실",
         "days": 11
+      },
+      {
+        "caseNumber": "20261127B00001",
+        "accType": "과실",
+        "days": 10
       },
       {
         "caseNumber": "20261125A00004",
@@ -8835,16 +8871,6 @@
         "days": 12
       },
       {
-        "caseNumber": "20261117A00053",
-        "accType": "단독",
-        "days": 20
-      },
-      {
-        "caseNumber": "20261123A00102",
-        "accType": "가해",
-        "days": 14
-      },
-      {
         "caseNumber": "20261110A00103",
         "accType": "가해",
         "days": 27
@@ -8855,14 +8881,9 @@
         "days": 17
       },
       {
-        "caseNumber": "20261123A00254",
+        "caseNumber": "20261111A00055",
         "accType": "단독",
-        "days": 9
-      },
-      {
-        "caseNumber": "20261120M00001",
-        "accType": "정비",
-        "days": 17
+        "days": 21
       },
       {
         "caseNumber": "20261125A00138",
@@ -8870,19 +8891,9 @@
         "days": 11
       },
       {
-        "caseNumber": "20261130A00064",
-        "accType": "단독",
+        "caseNumber": "20261130A00006",
+        "accType": "자차",
         "days": 7
-      },
-      {
-        "caseNumber": "20261118A00028",
-        "accType": "가해",
-        "days": 19
-      },
-      {
-        "caseNumber": "20261128A00021",
-        "accType": "과실",
-        "days": 9
       },
       {
         "caseNumber": "20261127A00112",
@@ -8890,24 +8901,24 @@
         "days": 10
       },
       {
-        "caseNumber": "20261114A00009",
-        "accType": "단독",
-        "days": 23
-      },
-      {
-        "caseNumber": "20261130A00006",
-        "accType": "자차",
-        "days": 7
-      },
-      {
-        "caseNumber": "20261120A00122",
-        "accType": "자차",
+        "caseNumber": "20261120M00001",
+        "accType": "정비",
         "days": 17
       },
       {
         "caseNumber": "20261111A00115",
         "accType": "과실",
         "days": 25
+      },
+      {
+        "caseNumber": "20261114A00009",
+        "accType": "단독",
+        "days": 23
+      },
+      {
+        "caseNumber": "20261120A00122",
+        "accType": "자차",
+        "days": 17
       },
       {
         "caseNumber": "20261120A00148",
@@ -8920,6 +8931,11 @@
         "days": 11
       },
       {
+        "caseNumber": "20261116A00272",
+        "accType": "가해",
+        "days": 20
+      },
+      {
         "caseNumber": "20261119A00149",
         "accType": "과실",
         "days": 17
@@ -8930,24 +8946,14 @@
         "days": 21
       },
       {
-        "caseNumber": "20261120A00145",
-        "accType": "단독",
-        "days": 17
-      },
-      {
-        "caseNumber": "20261116A00272",
-        "accType": "가해",
-        "days": 20
-      },
-      {
         "caseNumber": "20261123A00048",
         "accType": "단독",
         "days": 14
       },
       {
-        "caseNumber": "20261111A00055",
+        "caseNumber": "20261120A00145",
         "accType": "단독",
-        "days": 21
+        "days": 17
       },
       {
         "caseNumber": "20261130A00147",
@@ -8975,9 +8981,9 @@
         "days": 7
       },
       {
-        "caseNumber": "20261127A00050",
+        "caseNumber": "20261118M00012",
         "accType": "단독",
-        "days": 7
+        "days": 18
       },
       {
         "caseNumber": "20261126A00104",
@@ -8990,9 +8996,9 @@
         "days": 16
       },
       {
-        "caseNumber": "20261118M00012",
+        "caseNumber": "20261127A00050",
         "accType": "단독",
-        "days": 18
+        "days": 7
       },
       {
         "caseNumber": "20261127A00010",
@@ -9015,6 +9021,11 @@
         "days": 8
       },
       {
+        "caseNumber": "20261121A00015",
+        "accType": "과실",
+        "days": 15
+      },
+      {
         "caseNumber": "20261120A00141",
         "accType": "과실",
         "days": 17
@@ -9023,11 +9034,6 @@
         "caseNumber": "20261119A00140",
         "accType": "단독",
         "days": 18
-      },
-      {
-        "caseNumber": "20261121A00015",
-        "accType": "과실",
-        "days": 15
       },
       {
         "caseNumber": "20261127A00009",
@@ -9140,11 +9146,11 @@
     }
   },
   "completionRateTracking": {
-    "A_total": 4080,
-    "finalized": 3131,
-    "pending": 949,
-    "completionRate": 76.74,
-    "lastChecked": "2026-12-07T08:06:56.342Z"
+    "A_total": 4085,
+    "finalized": 3133,
+    "pending": 952,
+    "completionRate": 76.7,
+    "lastChecked": "2026-12-07T09:06:47.527Z"
   },
   "returnDelayTracking": {
     "note": "렌터카 반납 업로드 평균 지연 시간. 일자별로, 그날 반납일시에 해당하는 건들에 대해 max(반납완료 로그시각, 계약서저장 로그시각) - 반납일시(필드값)의 평균(분). 협력업체 전산입력 기강해이 확인용. 강현우 사원 요청으로 2026-11-09 추가, 매일 전일분을 배치로 계산.",
@@ -9457,11 +9463,11 @@
       },
       {
         "date": "2026-12-07",
-        "damageClosed": 97,
-        "negligenceClosed": 3,
-        "atfaultClaimSetup": 79,
-        "negligenceClaimSetup": 25,
-        "total": 204,
+        "damageClosed": 99,
+        "negligenceClosed": 5,
+        "atfaultClaimSetup": 85,
+        "negligenceClaimSetup": 26,
+        "total": 215,
         "source": "자동 계산",
         "note": "기준값이 12/4(금) 18:05 마감 스냅샷이라, 12/4 저녁~주말(12/5~6) 사이에 처리된 건(특히 AI 야간 청구설정분)이 12/7 하루치에 섞여 실제보다 부풀어 있을 수 있습니다. OSR 엑셀에 종결 일시 컬럼이 없어 주말분을 따로 떼어낼 수 없습니다."
       }
@@ -9486,11 +9492,11 @@
     },
     "latestSnapshot": {
       "date": "2026-12-07",
-      "damage_finalized": 2591,
-      "atfault_finalized": 3092,
-      "negligence_finalized": 1007,
-      "atfault_pending": 5,
-      "negligence_pending": 22
+      "damage_finalized": 2593,
+      "atfault_finalized": 3099,
+      "negligence_finalized": 1009,
+      "atfault_pending": 4,
+      "negligence_pending": 21
     }
   },
   "dataQualityFlags": [
