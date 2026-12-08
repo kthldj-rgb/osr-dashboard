@@ -9441,9 +9441,17 @@
         "avgMinutes": null,
         "count": 0,
         "note": "해당일 반납건 없음"
+      },
+      {
+        "date": "2026-12-07",
+        "avgMinutes": 291.6,
+        "count": 100,
+        "excludedCount": 1,
+        "extractFailedCount": 0,
+        "note": "평소(약 110~240분)보다 높음: 100건 중 19건이 반납 다음날(12/8) 오전에야 반납완료·계약서 저장 로그가 찍혀 10시간 이상 지연(최대 1,669분). 계산 버그 아님. 중앙값 약 90분. 진행내역은 OSR 진행내역 API(loanCarProcess/search)로 읽음."
       }
     ],
-    "lastComputedDate": "2026-12-06"
+    "lastComputedDate": "2026-12-07"
   },
   "dailyThroughput": {
     "note": "접수일 기준이 아니라 실제로 그 날짜에 새로 종결/청구설정된 건수(자동화+직원 전체). 전날 종료 시점 대비 증감으로 계산.",
