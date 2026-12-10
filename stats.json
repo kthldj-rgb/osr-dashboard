@@ -9773,9 +9773,17 @@
         "excludedCount": 2,
         "extractFailedCount": 0,
         "note": "중앙값 약 50분, 최대 978분, 음수(반납일시보다 먼저 로그 저장) 4건 그대로 포함. 제외 2건은 계약서 저장 로그 없음(반납건 총 114건). 진행내역은 OSR API(loanCarProcess/search)로 읽음."
+      },
+      {
+        "date": "2026-12-09",
+        "avgMinutes": 104.0,
+        "count": 131,
+        "excludedCount": 3,
+        "extractFailedCount": 0,
+        "note": "중앙값 약 39분, 최대 668분, 음수(반납일시보다 먼저 찍힌 로그) 2건 그대로 포함. 제외 3건은 계약서 저장 로그 없음(반납건 134건). 진행내역은 OSR API(loanCarProcess/search)로 추출."
       }
     ],
-    "lastComputedDate": "2026-12-08"
+    "lastComputedDate": "2026-12-09"
   },
   "dailyThroughput": {
     "note": "접수일 기준이 아니라 실제로 그 날짜에 새로 종결/청구설정된 건수(자동화+직원 전체). 전날 종료 시점 대비 증감으로 계산.",
